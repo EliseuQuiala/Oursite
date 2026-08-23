@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | ANASILVERSHOP</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../estilos/pages.css">
+
+</head>
+
+
+<body>
+
+    <!-- TOP BAR -->
+
+    <div class="top-bar">
+
+        <span>🚚 Entrega rápida </span>
+
+        <strong>
+            10% de desconto na primeira compra
+        </strong>
+
+        <span>
+            WhatsApp: +244 938 327 941
+        </span>
+
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="../home.html" class="logo">
+
+            <span>♕</span>
+
+            <div>
+
+                <strong>ANASILVERSHOP</strong>
+
+                <small>
+                    MODA • ESTILO • BELEZA
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav">
+
+            <a href="../home.html">
+                Início
+            </a>
+
+            <a href="roupas.html">
+                Roupas
+            </a>
+
+            <a href="calcados.html">
+                Calçados
+            </a>
+
+            <a href="beleza.html">
+                Beleza
+            </a>
+
+            <a href="sobre.html">
+                Sobre nós
+            </a>
+
+            <a href="contacto.html" class="active">
+                Contacto
+            </a>
+
+        </nav>
+
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+    </header>
+
+    <!-- BOTTOM BAR -->
+
+
+    <!-- HERO -->
+
+    <section class="page-hero contact-hero">
+
+        <div class="page-hero-content">
+
+            <span class="eyebrow">
+                FALE CONNOSCO
+            </span>
+
+            <h1>
+                Estamos aqui
+                <br>
+                para ajudar.
+            </h1>
+
+            <p>
+                Tem alguma dúvida sobre um produto,
+                pedido ou entrega? Entre em contacto
+                connosco.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <span class="eyebrow">
+                CONTACTOS
+            </span>
+
+            <h2>
+                Entre em contacto
+            </h2>
+
+            <p>
+                A nossa equipa está disponível para
+                responder às suas dúvidas e ajudar
+                na escolha dos seus produtos.
+            </p>
+
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    ◉
+                </span>
+
+                <div>
+
+                    <h3>
+                        WhatsApp
+                    </h3>
+
+                    <p>
+                        +244 938 327 941
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    @
+                </span>
+
+                <div>
+
+                    <h3>
+                        E-mail
+                    </h3>
+
+                    <p>
+                        contacto@anasilvershop.com
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    ◇
+                </span>
+
+                <div>
+
+                    <h3>
+                        Localização
+                    </h3>
+
+                    <p>
+                        Luanda, Angola
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORMULÁRIO -->
+
+        <div class="contact-form">
+
+            <span class="eyebrow">
+                ENVIE UMA MENSAGEM
+            </span>
+
+            <h2>
+                Como podemos ajudar?
+            </h2>
+
+
+            <form id="contactForm" autocomplete="on" method="post">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="nome">
+                            Nome
+                        </label>
+
+                        <input type="text" id="nome" placeholder="O seu nome" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="telefone">
+                            Telefone
+                        </label>
+
+                        <input type="tel" id="telefone" placeholder="+244..." required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="assunto">
+                        Assunto
+                    </label>
+
+                    <select id="assunto">
+
+                        <option disabled selected>
+                            Informação sobre produto
+                        </option>
+
+                        <option>
+                            Pedido
+                        </option>
+
+                        <option>
+                            Entrega
+                        </option>
+
+                        <option>
+                            Troca ou devolução
+                        </option>
+
+                        <option>
+                            Outro
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="mensagem">
+                        Mensagem
+                    </label>
+
+                    <textarea id="mensagem" rows="6" placeholder="Escreva a sua mensagem..." required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="gold-button">
+                    ENVIAR PELO WHATSAPP
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- HORÁRIO -->
+
+    <section class="contact-hours">
+
+        <div>
+
+            <span class="eyebrow">
+                ATENDIMENTO
+            </span>
+
+            <h2>
+                Estamos disponíveis
+            </h2>
+
+        </div>
+
+
+        <div class="hours">
+
+            <div>
+                <span>Segunda — Sexta</span>
+                <strong>08:00 — 18:00</strong>
+            </div>
+
+            <div>
+                <span>Sábado</span>
+                <strong>09:00 — 15:00</strong>
+            </div>
+
+            <div>
+                <span>Domingo</span>
+                <strong>Encerrado</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <strong>ANASILVERSHOP</strong>
+
+            <p>
+                Moda, estilo e beleza
+                para todos os momentos.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Comprar</h4>
+
+            <a href="roupas.html">
+                Roupas
+            </a>
+
+            <a href="calcados.html">
+                Calçados
+            </a>
+
+            <a href="beleza.html">
+                Beleza
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Empresa</h4>
+
+            <a href="sobre.html">
+                Sobre nós
+            </a>
+
+            <a href="contacto.html">
+                Contacto
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Contacto</h4>
+
+            <span>
+                Luanda, Angola
+            </span>
+
+            <span>
+                +244 938 327 941
+            </span>
+
+            <span>
+                contacto@anasilvershop.com
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../script/contacto.js"></script>
+</body>
+
+</html>
